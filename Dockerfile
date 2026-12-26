@@ -29,8 +29,7 @@ USER myuser
 COPY --chown=myuser:myuser requirements.txt ./
 
 # Install Python packages
-RUN pip install --no-cache-dir -r requirements.txt && \
-    pip install --no-cache-dir selenium axe-selenium-python
+RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy the rest of the source code
 COPY --chown=myuser:myuser . ./

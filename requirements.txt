@@ -1,10 +1,6 @@
-# Feel free to add your Python dependencies below. For formatting guidelines, see:
-# https://pip.pypa.io/en/latest/reference/requirements-file-format/
+# Python dependencies for the axe-core accessibility checker Actor.
+# Installed by the Dockerfile with: pip install --no-cache-dir -r requirements.txt
 
-apify < 4.0.0
-
-
-aiohttp>=3.9.0
-beautifulsoup4>=4.12.0
-h11<0.15,>=0.13
-httpcore>=1.0.0
+apify<4.0.0
+selenium
+axe-selenium-python
