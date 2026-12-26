@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "axe-core-accessibility-checker",
+  "title": "Axe-core Accessibility Checker",
+  "description": "Scans a web page with axe-core in headless Chrome and returns a structured accessibility report: WCAG violations with impact, help links and failing HTML elements, plus pass and incomplete counts.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-empty",
+    "generatedBy": "Mistral Vibe"
+  },
+  "dockerfile": "../Dockerfile"
+}

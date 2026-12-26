@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "title": "Axe-core Accessibility Checker Input",
+  "type": "object",
+  "properties": {
+    "url": {
+      "title": "Website URL",
+      "type": "string",
+      "description": "Full URL of the web page to scan for accessibility issues. The page is loaded in headless Chrome and tested with axe-core (WCAG 2.0/2.1/2.2 A/AA rules). The https:// prefix is added automatically if missing.",
+      "example": "https://example.com",
+      "default": "https://www.eett.gr",
+      "editor": "textfield"
+    }
+  },
+  "required": ["url"]
+}

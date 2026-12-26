@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": { "type": "string" },
+      "testedAt": { "type": "string" },
+      "status": { "type": "string", "enum": ["SUCCEEDED", "FAILED"] },
+      "error": { "type": "string" },
+      "violationsCount": { "type": "integer" },
+      "passesCount": { "type": "integer" },
+      "incompleteCount": { "type": "integer" },
+      "violations": { "type": "array" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "One row per scanned URL with violation counts.",
+      "transformation": {
+        "fields": ["url", "status", "violationsCount", "passesCount", "incompleteCount", "testedAt"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "status": { "label": "Status", "format": "text" },
+          "violationsCount": { "label": "Violations", "format": "number" },
+          "passesCount": { "label": "Passes", "format": "number" },
+          "incompleteCount": { "label": "Incomplete", "format": "number" },
+          "testedAt": { "label": "Tested at", "format": "date" }
+        }
+      }
+    }
+  }
+}
